@@ -32,6 +32,8 @@ nav{display:flex;gap:28px;font-weight:800;font-size:17px}nav a{text-decoration:n
 .cover{text-decoration:none}.cover:after{content:"";position:absolute;inset:0;border-radius:36px}.cover:focus-visible{outline:0}.tile:focus-within{outline:3px solid #5a35e8;outline-offset:4px}
 .more{display:inline-block;font-weight:800;margin-top:14px;border-bottom:3px solid var(--ac)}
 .duo{display:flex;gap:22px;justify-content:center;align-items:flex-start;margin-top:36px;transition:transform .35s}.duo img{width:46%;max-width:226px}.duo img+img{margin-top:44px}.tile:hover .duo{transform:translateY(-12px)}
+.pill{display:inline-block;background:var(--ac);color:var(--on);font-weight:800;font-size:16px;line-height:1.3;padding:7px 16px;border-radius:12px;margin-top:16px}.soon:hover .duo{transform:none}
+.duo.wide{display:block;position:relative}.duo.wide img{width:82%;max-width:none;border-radius:4.4%/9%}.duo.wide img+img{margin:-7% 0 0 18%}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;counter-reset:s}.steps li{border-top:3px solid var(--ink);padding-top:18px}.steps p{color:var(--soft);margin-top:8px}
 .talk{background:linear-gradient(110deg,#5b3df5,#9a37ee 55%,#f4668a);color:#fff;border-radius:36px;padding:52px 48px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between;scroll-margin:24px}
 .talk>div{flex:1 1 380px}.talk p{margin-top:12px;font-size:19px}.talk .btn{--ac:#fff;--on:#3c1fb8}.talk a:focus-visible{outline-color:#fff}
