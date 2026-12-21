@@ -37,6 +37,7 @@ nav{display:flex;gap:28px;font-weight:800;font-size:17px}nav a{text-decoration:n
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;counter-reset:s}.steps li{border-top:3px solid var(--ink);padding-top:18px}.steps p{color:var(--soft);margin-top:8px}
 .talk{background:linear-gradient(110deg,#5b3df5,#9a37ee 55%,#f4668a);color:#fff;border-radius:36px;padding:52px 48px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between;scroll-margin:24px}
 .talk>div{flex:1 1 380px}.talk p{margin-top:12px;font-size:19px}.talk .btn{--ac:#fff;--on:#3c1fb8}.talk a:focus-visible{outline-color:#fff}
+.ways{display:flex;flex-wrap:wrap;gap:12px 24px}.talk .ways{gap:12px;margin:0}.talk .line{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffffb3}
 footer{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;padding:36px 0 48px;color:var(--soft);font-size:16px}
 .stage{background:var(--bg);color:var(--fg);overflow:hidden}.app{padding-top:72px;align-items:start;max-height:720px}.app h1{margin-top:22px;font-size:clamp(36px,5vw,60px)}:lang(hy) .app h1{font-size:clamp(34px,4.6vw,54px)}
 .tag{font-weight:800;font-size:23px;margin-top:10px}.app .lead{color:inherit;margin-top:16px}.free{font-weight:800}
